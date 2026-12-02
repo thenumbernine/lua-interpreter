@@ -1,4 +1,4 @@
-[![Donate via Stripe](https://img.shields.io/badge/Donate-Stripe-green.svg)](https://buy.stripe.com/00gbJZ0OdcNs9zi288)<br>
+[![BuyMeACoffee](https://img.shields.io/badge/BuyMeA-Coffee-tan.svg)](https://buymeacoffee.com/thenumbernine)<br>
 
 ## A Drop-In Interpreter for your Scripts.
 
@@ -10,7 +10,7 @@ Usage:
 
 This brings you to a familiar `> ` prompt.
 I don't support incomplete statements just yet.
-I guess that's just a matter of catcing 'expected' errors when loading strings.  
+I guess that's just a matter of catcing 'expected' errors when loading strings.
 I'll do that later.
 
 I also don't support `_PROMPT` or `_PROMPT2` yet.
